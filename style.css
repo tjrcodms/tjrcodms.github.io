@@ -15,7 +15,7 @@ nav{position:sticky;top:0;background:rgba(255,255,255,.97);z-index:9;border-bott
 .navinner a{display:flex;align-items:center;gap:5px;color:#344747;position:relative;height:100%;white-space:nowrap}
 .navinner a:hover,.navinner .active,.navinner .cv,.navinner .home{color:var(--green);text-decoration:none}
 .navinner a.active:not(.home):after,.navinner a:hover:not(.home):after{position:absolute;content:"";height:2px;bottom:0;background:var(--green);width:100%}
-.home svg{width:48px;height:auto;display:block}.cv{margin-left:auto;font-weight:bold}
+.home svg{width:48px;height:auto;display:block}.cv{font-weight:bold}
 header{display:grid;grid-template-columns:1fr 24%;gap:5%;align-items:center;padding:42px 0 4px}
 h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.025em}
 h1{font-size:clamp(37px,4.3vw,49px);line-height:1.2}
@@ -145,3 +145,10 @@ footer span{order:3;width:100%}.work .desc{width:100%}.identity p{font-size:15.5
 
 @media(max-width:420px){.navinner{font-size:12px;width:94%}.home svg{width:30px}}
 @media(max-width:360px){.navinner{width:96%;font-size:12px}.home svg{width:26px}}
+
+/* contact icons beside CV in the top bar */
+.navright{display:flex;align-items:center;gap:14px;margin-left:auto;height:100%}
+.navinner .contacts a{height:36px;color:var(--green)}
+.navinner .contacts a:after{display:none}
+.hdrcontacts{display:none}
+@media(max-width:660px){.navcontacts{display:none}.hdrcontacts{display:flex}.navright{margin-left:0}}
